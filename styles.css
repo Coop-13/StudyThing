@@ -1,0 +1,58 @@
+:root {
+  color-scheme: light;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  color: #1f2937;
+  background: #f8fafc;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: #f8fafc; }
+
+.app-header {
+  background: #2563eb;
+  color: white;
+  padding: 1rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.app-header nav a {
+  color: white;
+  margin-left: 1rem;
+  text-decoration: none;
+}
+
+main { max-width: 900px; margin: 0 auto; padding: 2rem 1rem 3rem; }
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+  margin-bottom: 1rem;
+}
+
+button, select {
+  padding: 0.7rem 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button { background: #2563eb; color: white; }
+button.secondary { background: #e2e8f0; color: #111827; }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.option-list { display: grid; gap: 0.75rem; margin-top: 1rem; }
+.option-list button {
+  width: 100%; text-align: left; background: #eff6ff; color: #1d4ed8;
+}
+.option-list button.selected { background: #2563eb; color: white; }
+
+.quiz-controls, .result-summary { display: flex; justify-content: space-between; gap: 0.75rem; align-items: center; flex-wrap: wrap; }
+
+@media (max-width: 640px) {
+  .app-header { flex-direction: column; align-items: flex-start; gap: 0.5rem; }
+  main { padding: 1rem; }
+}
